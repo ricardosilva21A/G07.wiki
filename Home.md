@@ -1,12 +1,14 @@
 # G07 — Aplicação de Pesquisa e Gestão de Estacionamentos
 
-O objetivo deste projeto é desenvolver uma aplicação de software que facilite a procura de estacionamento, permitindo aos utilizadores consultar parques privados pagos, comparar preços e disponibilidade e, quando possível, efetuar reservas antecipadas.
+O objetivo deste projeto é desenvolver uma aplicação de software que facilite a pesquisa e a escolha de estacionamento, reunindo informação relativa a parques privados pagos e a estacionamentos públicos ou gratuitos na via pública.
 
-A plataforma dará prioridade aos parques privados aderentes, através da integração com os seus sistemas de informação, promovendo a sua utilização e criando oportunidades de colaboração comercial.
+A plataforma permitirá aos utilizadores pesquisar locais de estacionamento e consultar informações relevantes, como localização, tarifas, características, restrições e disponibilidade, sempre que esses dados estejam acessíveis. Nos parques privados aderentes, pretende-se recorrer à integração com os sistemas dos operadores para obter informação operacional atualizada.
 
-Complementarmente, permitirá aos utilizadores partilhar informações sobre estacionamentos públicos ou gratuitos, incluindo estimativas de capacidade, padrões habituais de ocupação e reportes de disponibilidade. Esta componente comunitária funcionará de forma semelhante ao Waze, recorrendo a confirmações e contribuições dos utilizadores para melhorar a atualidade e a fiabilidade da informação.
+Complementarmente, a aplicação incluirá uma componente comunitária que permitirá aos utilizadores partilhar observações sobre o estacionamento na via pública, nomeadamente estimativas de capacidade, padrões habituais de ocupação e reportes de disponibilidade. Estas contribuições poderão ser utilizadas para complementar a informação existente, tendo em consideração a sua origem, atualidade e fiabilidade.
 
-A aplicação procurará, assim, combinar informação oficial dos operadores com conhecimento local da comunidade, ajudando os condutores a encontrar alternativas de estacionamento de forma mais informada.
+A solução procurará combinar informação proveniente dos operadores, de fontes públicas e da comunidade, proporcionando uma visão centralizada e mais completa das alternativas de estacionamento. Poderá ainda contemplar informação sobre carregadores para veículos elétricos, incluindo as suas características e estado de disponibilidade, quando conhecido.
+
+Desta forma, pretende-se apoiar os condutores na pesquisa, comparação e seleção de estacionamento, facilitando uma tomada de decisão mais informada. Funcionalidades adicionais, como reservas antecipadas e pagamentos digitais, poderão ser consideradas em fases posteriores do desenvolvimento.
 
 ---
 
