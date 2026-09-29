@@ -16,13 +16,13 @@ Desta forma, pretende-se apoiar os condutores na pesquisa, comparação e seleç
 
 Consiste em 7 Sprints:
 
-- Sprint01 — [Visão do produto](https://github.com/ricardosilva21A/repo_m3/wiki/SP01.Vis%C3%A3o%E2%80%90do%E2%80%90produto)
-- Sprint02 — [Definição do negócio](https://github.com/ricardosilva21A/repo_m3/wiki/SP02.Defini%C3%A7%C3%A3o-do-neg%C3%B3cio)
-- Sprint03 — [Definição dos requisitos](https://github.com/ricardosilva21A/repo_m3/wiki/SP03.Defini%C3%A7%C3%A3o-dos-requisitos)
-- Sprint04 — [Planeamento Inicial do Projeto](https://github.com/ricardosilva21A/repo_m3/wiki/SP04.Planeamento-Inicial-do-Projeto)
-- Sprint05 — [Sprint de Desenvolvimento 01](https://github.com/ricardosilva21A/repo_m3/wiki/SP05.Sprint-de-Desenvolvimento-01)
-- Sprint06 — [Sprint de Desenvolvimento 02](https://github.com/ricardosilva21A/repo_m3/wiki/SP06.Sprint-de-Desenvolvimento-02)
-- Sprint07 — [Sprint de Desenvolvimento 03](https://github.com/ricardosilva21A/repo_m3/wiki/SP07.Sprint-de-Desenvolvimento-03)
+- Sprint01 — [Visão do produto](https://github.com/ricardosilva21A/G07/wiki/SP01.Vis%C3%A3o%E2%80%90do%E2%80%90produto)
+- Sprint02 — [Definição do negócio](https://github.com/ricardosilva21A/G07/wiki/SP02.Defini%C3%A7%C3%A3o-do-neg%C3%B3cio)
+- Sprint03 — [Definição dos requisitos](https://github.com/ricardosilva21A/G07/wiki/SP03.Defini%C3%A7%C3%A3o-dos-requisitos)
+- Sprint04 — [Planeamento Inicial do Projeto](https://github.com/ricardosilva21A/G07/wiki/SP04.Planeamento-Inicial-do-Projeto)
+- Sprint05 — [Sprint de Desenvolvimento 01](https://github.com/ricardosilva21A/G07/wiki/SP05.Sprint-de-Desenvolvimento-01)
+- Sprint06 — [Sprint de Desenvolvimento 02](https://github.com/ricardosilva21A/G07/wiki/SP06.Sprint-de-Desenvolvimento-02)
+- Sprint07 — [Sprint de Desenvolvimento 03](https://github.com/ricardosilva21A/G07/wiki/SP07.Sprint-de-Desenvolvimento-03)
 
 ---
 
