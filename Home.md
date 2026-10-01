@@ -18,6 +18,8 @@ Desta forma, pretende-se apoiar os condutores na **pesquisa e comparação das a
 
 Funcionalidades adicionais, como **reservas antecipadas e pagamentos digitais**, poderão ser consideradas em fases posteriores do desenvolvimento, dependendo do âmbito definido para o projeto.
 
+![App Mapa](https://play-lh.googleusercontent.com/jt2uMyn3huGgxFg3rSn0a31stYBYJRyzmxXg7cVXQ2D_cP_MneuKayvZR7j-rmuIDbWOEl9L-wl-7mdZS-4o6Q=s0-br30)
+
 ---
 
 ## Sprints
