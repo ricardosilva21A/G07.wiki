@@ -1,14 +1,9 @@
 # G07 — Aplicação de Pesquisa e Gestão de Estacionamentos
 
-O objetivo deste projeto é desenvolver uma aplicação de software que facilite a **pesquisa, comparação e escolha de estacionamento**, reunindo informação proveniente de diferentes fontes.
+O G07 consiste no desenvolvimento de uma aplicação que permite pesquisar, consultar e comparar alternativas de estacionamento, reunindo informação proveniente de diferentes fontes.
 
-A aplicação permitirá consultar informação sobre **parques privados e estacionamento público ou gratuito na via pública**, incluindo localização, tarifas, horários, características, restrições e disponibilidade, sempre que esses dados estejam acessíveis.
+A solução combina informação de parques de estacionamento, estacionamento público e contributos da comunidade, permitindo aos utilizadores encontrar informação relevante sobre os locais de estacionamento.
 
-A solução abrangerá ainda **informação comunitária**, permitindo aos utilizadores partilhar observações sobre as condições de estacionamento na via pública, bem como informação relativa a **carregadores para veículos elétricos**.
-
-A plataforma procurará combinar informação proveniente de **operadores, fontes públicas e comunidade**, permitindo uma consulta centralizada e facilitando a comparação entre diferentes alternativas de estacionamento.
-
-**Fora de âmbito nesta fase:** reservas antecipadas e pagamentos digitais, que poderão ser considerados em fases posteriores do desenvolvimento.
 
 ![Estacionamento](https://play-lh.googleusercontent.com/jt2uMyn3huGgxFg3rSn0a31stYBYJRyzmxXg7cVXQ2D_cP_MneuKayvZR7j-rmuIDbWOEl9L-wl-7mdZS-4o6Q=s0-br30)
 
