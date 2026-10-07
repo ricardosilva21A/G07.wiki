@@ -31,4 +31,4 @@ O desenvolvimento do projeto encontra-se organizado em **7 Sprints**:
 
 ## Notas
 
-Os diagramas UML serão construídos com recurso ao software [Visual Paradigm](https://www.visual-paradigm.com/).
+Todos os diagramas serão construídos com recurso ao software [Visual Paradigm](https://www.visual-paradigm.com/).
