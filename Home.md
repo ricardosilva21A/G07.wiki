@@ -19,13 +19,10 @@ O desenvolvimento do projeto encontra-se organizado em **7 Sprints**:
 
 - **Sprint 02 — Definição dos Requisitos** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP03.Defini%C3%A7%C3%A3o-dos-requisitos)
 
-- **Sprint 04 — Planeamento Inicial do Projeto** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP04.Planeamento-Inicial-do-Projeto)
+- **Sprint 03 — Planeamento Inicial do Projeto** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP04.Planeamento-Inicial-do-Projeto)
 
-- **Sprint 05 — Sprint de Desenvolvimento 01** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP05.Sprint-de-Desenvolvimento-01)
+- **Sprint 04 — Sprint de Desenvolvimento 01** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP05.Sprint-de-Desenvolvimento-01)
 
-- **Sprint 06 — Sprint de Desenvolvimento 02** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP06.Sprint-de-Desenvolvimento-02)
-
-- **Sprint 07 — Sprint de Desenvolvimento 03** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP07.Sprint-de-Desenvolvimento-03)
 
 ---
 
