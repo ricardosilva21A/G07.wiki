@@ -1,31 +1,49 @@
-# G07 — Aplicação de Pesquisa e Gestão de Estacionamentos
+# G07. Aplicação de Pesquisa e Gestão de Estacionamentos
 
-O G07 consiste no desenvolvimento de uma aplicação que permite pesquisar, consultar e comparar alternativas de estacionamento, reunindo informação proveniente de diferentes fontes.
+O G07 é uma aplicação móvel (Android e iOS) para pesquisar, consultar e comparar alternativas de estacionamento perto de um destino, tendo em conta o custo para o tempo de permanência, a disponibilidade estimada e as regras do local. Reúne informação de entidades públicas, de entidades privadas e da comunidade de utilizadores.
 
-A solução combina informação de parques de estacionamento, estacionamento público e contributos da comunidade, permitindo aos utilizadores encontrar informação relevante sobre os locais de estacionamento.
+Projeto da unidade curricular de **Análise e Modelação de Software (AMS)**, Licenciatura em Engenharia de Sistemas Informáticos, IPCA, 2026/27. O projeto limita-se à análise e modelação da aplicação: não inclui a implementação, e a interface é representada por mockups e por um protótipo interativo.
 
+---
 
-![Estacionamento](https://play-lh.googleusercontent.com/jt2uMyn3huGgxFg3rSn0a31stYBYJRyzmxXg7cVXQ2D_cP_MneuKayvZR7j-rmuIDbWOEl9L-wl-7mdZS-4o6Q=s0-br30)
+## Equipa
+
+O projeto segue a metodologia Scrum.
+
+| Membro | Papel |
+|---|---|
+| Pedro Antunes | Product Owner |
+| Ricardo Silva | Scrum Master |
+| Armando Carvalho | Developer |
+| Margarida Carvalho | Developer |
+| Tiago Lopes | Developer |
 
 ---
 
 ## Sprints
 
-O desenvolvimento do projeto encontra-se organizado em **7 Sprints**:
+| Sprint | Páginas | Entrega | Estado |
+|---|---|---|---|
+| Sprint 01 | [SP01.Visão do Produto](SP01.Visão‐do‐produto) | 11/10/2026 | Entregue |
+| Sprint 02 | [SP02.Definição do Negócio](SP02.Definição-do-Negócio)<br/>[SP02.Definição dos Requisitos](SP02.Definição-dos-Requisitos) | 22/11/2026 | Em revisão |
+| Sprint 03 | [SP03.Planeamento Inicial do Projeto](SP03.Planeamento-Inicial-do-Projeto)<br/>[SP03.Sprint de Desenvolvimento 01](SP03.Sprint-de-Desenvolvimento-01) | 06/12/2026 | Em curso |
+| Sprint 04 | [SP04.Sprint de Desenvolvimento 02](SP04.Sprint-de-Desenvolvimento-02) | 03/01/2027 | Por iniciar |
 
-- **Sprint 01 — Visão do Produto** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP01.Vis%C3%A3o%E2%80%90do%E2%80%90produto)
-
-- **Sprint 02 — Definição do Negócio** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP02.Defini%C3%A7%C3%A3o-do-Neg%C3%B3cio)
-
-- **Sprint 02 — Definição dos Requisitos** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP02.Defini%C3%A7%C3%A3o-dos-Requisitos)
-
-- **Sprint 03 — Planeamento Inicial do Projeto** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP03.Planeamento-Inicial-do-Projeto)
-
-- **Sprint 03 — Sprint de Desenvolvimento 01** — [Aceder à Sprint](https://github.com/ricardosilva21A/G07/wiki/SP03.Sprint-de-Desenvolvimento-01)
-
+A defesa final do projeto é a 05/01/2027.
 
 ---
 
-## Notas
+## Gestão do projeto
 
-Todos os diagramas serão construídos com recurso ao software [Visual Paradigm](https://www.visual-paradigm.com/).
+- **Tarefas:** cada sprint tem um [milestone](https://github.com/ricardosilva21A/G07/milestones) e as tarefas são geridas em [issues](https://github.com/ricardosilva21A/G07/issues), com responsável, etiqueta da sprint e critério de aceitação.
+- **Documentação:** esta wiki, com uma página por entregável do guia do projeto.
+- **Ficheiros:** os diagramas e os mockups estão na pasta [`docs`](https://github.com/ricardosilva21A/G07/tree/main/docs) do repositório.
+
+## Ferramentas
+
+| Ferramenta | Utilização |
+|---|---|
+| GitHub (wiki, issues e milestones) | Documentação, controlo de versões e gestão de tarefas |
+| Visual Paradigm | Diagramas UML e BPMN |
+| Mermaid | Diagramas incluídos diretamente na wiki (arquitetura e estados) |
+| Figma | Mockups e protótipo interativo |
