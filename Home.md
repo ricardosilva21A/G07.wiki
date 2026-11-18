@@ -45,5 +45,4 @@ A defesa final do projeto é a 05/01/2027.
 |---|---|
 | GitHub (wiki, issues e milestones) | Documentação, controlo de versões e gestão de tarefas |
 | Visual Paradigm | Diagramas UML e BPMN |
-| Mermaid | Diagramas incluídos diretamente na wiki (arquitetura e estados) |
 | Figma | Mockups e protótipo interativo |
