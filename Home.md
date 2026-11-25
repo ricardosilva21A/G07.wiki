@@ -16,7 +16,6 @@ O projeto segue a metodologia Scrum.
 | Ricardo Silva | Scrum Master |
 | Armando Carvalho | Developer |
 | Margarida Carvalho | Developer |
-| Tiago Lopes | Developer |
 
 ---
 
