@@ -35,7 +35,7 @@ A defesa final do projeto é a 05/01/2027.
 ## Gestão do projeto
 
 - **Tarefas:** cada sprint tem um [milestone](https://github.com/ricardosilva21A/G07/milestones) e as tarefas são geridas em [issues](https://github.com/ricardosilva21A/G07/issues), com responsável, etiqueta da sprint e critério de aceitação.
-- **Documentação:** esta wiki, com uma página por entregável do guia do projeto.
+- **Documentação:** esta wiki.
 - **Ficheiros:** os diagramas e os mockups estão na pasta [`docs`](https://github.com/ricardosilva21A/G07/tree/main/docs) do repositório.
 
 ## Ferramentas
