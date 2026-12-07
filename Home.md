@@ -24,8 +24,8 @@ O projeto segue a metodologia Scrum.
 | Sprint | Páginas | Entrega | Estado |
 |---|---|---|---|
 | Sprint 01 | [SP01.Visão do Produto](SP01.Visão‐do‐produto) | 11/10/2026 | Entregue |
-| Sprint 02 | [SP02.Definição do Negócio](SP02.Definição-do-Negócio)<br/>[SP02.Definição dos Requisitos](SP02.Definição-dos-Requisitos) | 22/11/2026 | Em revisão |
-| Sprint 03 | [SP03.Planeamento Inicial do Projeto](SP03.Planeamento-Inicial-do-Projeto)<br/>[SP03.Sprint de Desenvolvimento 01](SP03.Sprint-de-Desenvolvimento-01) | 06/12/2026 | Em curso |
+| Sprint 02 | [SP02.Definição do Negócio](SP02.Definição-do-Negócio)<br/>[SP02.Definição dos Requisitos](SP02.Definição-dos-Requisitos) | 22/11/2026 | Entregue |
+| Sprint 03 | [SP03.Planeamento Inicial do Projeto](SP03.Planeamento-Inicial-do-Projeto)<br/>[SP03.Sprint de Desenvolvimento 01](SP03.Sprint-de-Desenvolvimento-01) | 20/12/2026 | Em curso |
 | Sprint 04 | [SP04.Sprint de Desenvolvimento 02](SP04.Sprint-de-Desenvolvimento-02) | 03/01/2027 | Por iniciar |
 
 A defesa final do projeto é a 05/01/2027.
